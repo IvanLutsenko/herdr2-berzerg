@@ -12,6 +12,11 @@ To add one, give Herdr's agent this repo's link: it reads the `RECIPE.md`, copie
 `~/.config/herdr-app` and switches to it. The limits need
 [usagebar](https://github.com/senna-lang/herdr-agent-usage).
 
+## Pairs well with
+
+- [herdr2-move-menu](https://github.com/IvanLutsenko/herdr2-move-menu): a terminal menu that moves a
+  terminal to a new space or into another space or tab. Add it with `"terminal_menu": "move-menu"`.
+
 ## Credits
 
 - [Herdr](https://herdr.dev): `berzerg-side` and `berzerg-pane` start from the mods
