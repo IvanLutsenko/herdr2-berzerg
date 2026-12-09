@@ -5,7 +5,7 @@ status, provider limits as 270° dials. Gruvbox, light and dark.
 
 ![berzerg](berzerg/preview.png)
 
-- [`berzerg/`](berzerg/RECIPE.md): the whole layout (sidebar, pane header, notifications, limits, themes).
+- [`berzerg/`](berzerg/RECIPE.md): the whole layout (sidebar, pane header, limits, themes).
 - [`berzerg-limits/`](berzerg-limits/RECIPE.md): only the limits dials, for any sidebar.
 
 To add one, give Herdr's agent this repo's link: it reads the `RECIPE.md`, copies the folder into
@@ -14,8 +14,8 @@ To add one, give Herdr's agent this repo's link: it reads the `RECIPE.md`, copie
 
 ## Credits
 
-- [Herdr](https://herdr.dev): `berzerg-side`, `berzerg-pane` and `berzerg-toast` start from the mods
-  `sheet-side`, `sheet-pane` and `toast` that ship with it (Apache-2.0), and the layout from its `main`.
+- [Herdr](https://herdr.dev): `berzerg-side` and `berzerg-pane` start from the mods
+  `sheet-side` and `sheet-pane` that ship with it (Apache-2.0), and the layout from its `main`.
 - [gruvbox](https://github.com/morhetz/gruvbox) by Pavel Pertsev: the palette of both themes
   (`berzerg-light`, `berzerg-dark`).
 - [usagebar / Agent Usage](https://github.com/senna-lang/herdr-agent-usage) by senna-lang: all the limit

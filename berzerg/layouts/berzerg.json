@@ -483,7 +483,6 @@
     10
   ],
   "preview": "mods/sheet-tabs/preview.svg",
-  "toast": "berzerg-toast",
   "theme": {
     "light": "berzerg-light",
     "dark": "berzerg-dark"

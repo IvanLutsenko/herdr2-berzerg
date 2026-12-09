@@ -65,8 +65,6 @@ a small dot. No buttons appear on hover.
   (with nothing shown yet, the block shows the error). Crossing 50, 20, 10 or 5 % left in a
   window posts one notification per threshold. In a folded (narrow) sidebar the block shows only the
   worst number per provider, in the dial color.
-- **Notifications** (berzerg-toast): as Herdr's toast, and also sent to macOS Notification Center when
-  the Herdr window is not active.
 - The sidebar folds with the usual sidebar key (`layout.toggle:sidebar`).
 
 ## Built from
@@ -79,13 +77,11 @@ Clone of the shipped `main` layout (0.1.20). Root row: `sidebar` column and `wor
 - `work`: 4 px rows above and below, the shipped `sheet-tabs` block hidden, `sheet` row with the `main`
   tab block (pane header mod `berzerg-pane`, height 32, gap 4, corners 9), the shipped `files` /
   `changes` panel, and a 4 px right margin.
-- `toast`: `berzerg-toast`.
 
 Mods:
 - `berzerg-side`: clone of the shipped `sheet-side` (sidebar parts by the `part` prop). Lamps,
   wells, space cards with agents and plain terminals, the machine switcher.
 - `berzerg-pane`: clone of `sheet-pane` (pane header).
-- `berzerg-toast`: clone of `toast`.
 - `berzerg-limits`: new. `limits.js` holds the pure helpers (`node limits.check.mjs` checks them).
 
 ## What it touches outside its folder
@@ -95,7 +91,6 @@ Mods:
   `~/.config/herdr/plugins/github/usagebar-*/bin/run-usagebar.sh`. Without it the block says how to get it.
   Claude limits reach usagebar through its Claude Code status line bridge; see its README.
 - `berzerg-side` runs `git` (worktree info for spaces) and `hc` (machines, pins), like `sheet-side`.
-- `berzerg-toast` runs `osascript` to post macOS notifications.
 
 ## Notes
 
