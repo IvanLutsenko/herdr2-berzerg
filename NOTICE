@@ -1,0 +1,12 @@
+herdr2-berzerg
+Copyright 2026 Ivan Lutsenko
+
+berzerg-side, berzerg-pane and berzerg-toast are modified copies of the mods
+sheet-side, sheet-pane and toast shipped with Herdr (https://herdr.dev),
+licensed under the Apache License 2.0. Changes are marked with "berzerg:" comments.
+
+berzerg-limits reads limit data from usagebar
+(https://github.com/senna-lang/herdr-agent-usage, MIT), which is not included.
+
+The colors of berzerg-light and berzerg-dark come from gruvbox
+(https://github.com/morhetz/gruvbox, MIT, Pavel Pertsev).
